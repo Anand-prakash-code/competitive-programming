@@ -6,6 +6,6 @@
 
     printf ("The ascii value of A is %d ",asciiValue);
 
-return 0;
+return 0 ;
 
  }
